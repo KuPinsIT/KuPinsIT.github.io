@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="terminal">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nguyen Thanh Cuong — Senior Software Engineer (.NET / Full-stack)</title>
+  <meta name="description" content="CV of Nguyen Thanh Cuong, Senior Software Engineer with 10 years of experience in C#/.NET, Angular, Azure and Flutter.">
+  <meta property="og:title" content="Nguyen Thanh Cuong — Senior Software Engineer">
+  <meta property="og:description" content="Senior Software Engineer · .NET / Full-stack · Ho Chi Minh City, Vietnam">
+  <meta property="og:type" content="profile">
+  <meta name="theme-color" content="#0d1117">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231F3A5F'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='26' font-weight='700' fill='white' text-anchor='middle'%3ENC%3C/text%3E%3C/svg%3E">
+  <script>
+    (function () {
+      var t = new URLSearchParams(location.search).get('theme');
+      if (t) document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <style>
+    :root {
+      --accent: #1F3A5F;
+      --text: #1f2328;
+      --muted: #57606a;
+      --rule: #1F3A5F;
+      --bg: #eef1f5;
+      --paper: #ffffff;
+      --chip: #eef2f7;
+      --line: #d3dce7;
+      --hover: #f5f8fc;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --accent: #8fb4e3;
+        --text: #e6edf3;
+        --muted: #9da7b3;
+        --rule: #5d7fa8;
+        --bg: #0d1117;
+        --paper: #161b22;
+        --chip: #1f2a38;
+        --line: #2d3a4a;
+        --hover: #1b222c;
+      }
+    }
+
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+    a { color: inherit; text-decoration: none; }
+    .nowrap { white-space: nowrap; }
+    a:hover { color: var(--accent); text-decoration: underline; }
+
+    .page {
+      max-width: 860px;
+      margin: 40px auto;
+      padding: 56px 64px;
+      background: var(--paper);
+      border-radius: 6px;
+      box-shadow: 0 1px 3px rgba(0,0,0,.08), 0 8px 24px rgba(0,0,0,.06);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 34px;
+      line-height: 1.15;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    header .role {
+      margin: 6px 0 14px;
+      font-size: 17px;
+      font-weight: 600;
+    }
+    .contact {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 20px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .contact li { display: inline-flex; align-items: center; gap: 6px; }
+    .contact svg { width: 15px; height: 15px; fill: var(--accent); flex: none; }
+
+    section { margin-top: 28px; }
+    h2 {
+      margin: 0 0 12px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--rule);
+      font-size: 15px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    p { margin: 0; }
+
+    .skills { display: grid; grid-template-columns: max-content 1fr; gap: 4px 16px; margin: 0; }
+    .skills dt { font-weight: 600; }
+    .skills dd { margin: 0; }
+
+    .job + .job { margin-top: 18px; }
+    .job-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+    }
+    .job-head h3 { margin: 0; font-size: 15px; }
+    .job-head h3 .company { font-weight: 600; }
+    .job-head time { flex: none; font-size: 14px; font-weight: 600; color: var(--muted); white-space: nowrap; }
+    .project { margin: 2px 0 6px; color: var(--muted); font-size: 14px; font-style: italic; }
+    ul { margin: 0; padding-left: 18px; }
+    li { margin: 2px 0; }
+    li::marker { color: var(--accent); }
+
+    .edu { list-style: none; padding: 0; }
+    .edu li { display: flex; justify-content: space-between; gap: 12px; }
+    .edu li span:last-child { flex: none; color: var(--muted); }
+
+    .actions {
+      max-width: 860px;
+      margin: -24px auto 40px;
+      padding: 0 8px;
+      display: flex;
+      justify-content: flex-end;
+    }
+    .actions button {
+      font: inherit;
+      font-size: 14px;
+      padding: 8px 16px;
+      border: 1px solid var(--accent);
+      border-radius: 6px;
+      background: transparent;
+      color: var(--accent);
+      cursor: pointer;
+    }
+    .actions button:hover { background: var(--accent); color: var(--paper); }
+
+    /* Web-only styling: header band, skill chips, timeline, hover. Print keeps the plain layout. */
+    @media screen {
+      .page { padding-top: 0; overflow: hidden; }
+      header {
+        margin: 0 -64px 4px;
+        padding: 44px 64px 32px;
+        background: #1F3A5F;
+        color: #fff;
+      }
+      header h1 { color: #fff; }
+      header .role { color: #dbe6f3; }
+      .contact { color: #c3d2e5; }
+      .contact svg { fill: #9fc0e8; }
+      .contact a:hover { color: #fff; }
+
+      .skills { gap: 8px 18px; }
+      .skills dt { padding-top: 3px; }
+      .skills dd { display: flex; flex-wrap: wrap; gap: 6px; }
+      .chip {
+        padding: 2px 10px;
+        border-radius: 999px;
+        background: var(--chip);
+        font-size: 13.5px;
+        line-height: 1.6;
+        white-space: nowrap;
+      }
+
+      .timeline { margin-left: 6px; padding-left: 24px; border-left: 2px solid var(--line); }
+      .job {
+        position: relative;
+        margin-left: -12px;
+        padding: 10px 12px;
+        border-radius: 8px;
+        transition: background-color .15s ease;
+      }
+      .job + .job { margin-top: 6px; }
+      .job::before {
+        content: "";
+        position: absolute;
+        left: -20px;
+        top: 17px;
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        border: 2px solid var(--accent);
+        background: var(--paper);
+        transition: background-color .15s ease;
+      }
+      .job:first-child::before, .job:hover::before { background: var(--accent); }
+      .job:hover { background: var(--hover); }
+    }
+
+    /* ===== Theme: sidebar (two columns on wide screens) ===== */
+    @media screen and (min-width: 900px) {
+      html[data-theme="sidebar"] .page {
+        max-width: 1060px;
+        padding: 0;
+        display: grid;
+        grid-template-columns: 310px 1fr;
+        grid-template-rows: auto auto auto auto 1fr;
+        background: linear-gradient(to right, #1F3A5F 310px, var(--paper) 310px);
+      }
+      html[data-theme="sidebar"] header { grid-column: 1; grid-row: 1 / 3; margin: 0; padding: 48px 32px 8px; background: none; }
+      html[data-theme="sidebar"] header h1 { font-size: 28px; }
+      html[data-theme="sidebar"] .contact { flex-direction: column; gap: 8px; margin-top: 18px; }
+      html[data-theme="sidebar"] section[aria-labelledby="skills"] { grid-column: 1; grid-row: 3; padding: 0 32px; }
+      html[data-theme="sidebar"] section[aria-labelledby="education"] { grid-column: 1; grid-row: 4; padding: 0 32px 48px; }
+      html[data-theme="sidebar"] section[aria-labelledby="profile"] { grid-column: 2; grid-row: 1; align-self: start; margin: 0; padding: 48px 52px 0; }
+      html[data-theme="sidebar"] section[aria-labelledby="experience"] { grid-column: 2; grid-row: 2 / 6; padding: 0 52px 52px; }
+      html[data-theme="sidebar"] section[aria-labelledby="skills"] h2,
+      html[data-theme="sidebar"] section[aria-labelledby="education"] h2 { color: #fff; border-color: rgba(255,255,255,.3); }
+      html[data-theme="sidebar"] .skills { grid-template-columns: 1fr; gap: 0; color: #e6eef8; }
+      html[data-theme="sidebar"] .skills dt { font-size: 13px; color: #9fc0e8; padding-top: 0; }
+      html[data-theme="sidebar"] .skills dd { margin-bottom: 12px; }
+      html[data-theme="sidebar"] .chip { background: rgba(255,255,255,.12); color: #fff; font-size: 13px; }
+      html[data-theme="sidebar"] .edu { color: #e6eef8; font-size: 14px; }
+      html[data-theme="sidebar"] .edu li { flex-direction: column; gap: 0; margin-bottom: 10px; }
+      html[data-theme="sidebar"] .edu li span:last-child { color: #9fc0e8; }
+      html[data-theme="sidebar"] .actions { max-width: 1060px; }
+    }
+
+    /* ===== Theme: editorial (serif, monochrome, label column) ===== */
+    @media screen {
+      html[data-theme="editorial"] {
+        --accent: #111; --text: #222; --muted: #6b6b6b; --rule: #d9d9d4;
+        --bg: #f4f3ef; --paper: #fffefb; --chip: transparent; --line: #e3e2dc; --hover: #f7f6f1;
+      }
+      html[data-theme="editorial"] .page { box-shadow: none; border: 1px solid #e6e4dd; border-radius: 2px; }
+      html[data-theme="editorial"] header { margin: 0; padding: 56px 0 24px; background: none; color: var(--text); border-bottom: 1px solid var(--rule); }
+      html[data-theme="editorial"] header h1 {
+        color: #111; text-transform: none; letter-spacing: -.01em; font-weight: 400; font-size: 42px;
+        font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+      }
+      html[data-theme="editorial"] header .role { color: var(--muted); font-weight: 400; font-style: italic; font-family: Georgia, serif; }
+      html[data-theme="editorial"] .contact { color: var(--muted); }
+      html[data-theme="editorial"] .contact svg { fill: #999; }
+      html[data-theme="editorial"] .contact a:hover { color: #111; }
+      html[data-theme="editorial"] section { display: grid; grid-template-columns: 150px 1fr; gap: 0 24px; margin-top: 32px; }
+      html[data-theme="editorial"] h2 { border: 0; padding: 2px 0 0; font-size: 12px; letter-spacing: .14em; color: var(--muted); }
+      html[data-theme="editorial"] .chip { border: 1px solid #dcdad3; border-radius: 3px; }
+      html[data-theme="editorial"] .timeline { border: 0; padding-left: 0; margin-left: 0; }
+      html[data-theme="editorial"] .job::before { display: none; }
+      html[data-theme="editorial"] .job-head h3 { font-family: Georgia, serif; font-size: 16.5px; font-weight: 600; }
+      html[data-theme="editorial"] li::marker { color: #aaa; }
+      html[data-theme="editorial"] .actions button { border-color: #111; color: #111; }
+      html[data-theme="editorial"] .actions button:hover { background: #111; color: #fff; }
+    }
+    @media screen and (max-width: 720px) {
+      html[data-theme="editorial"] header { padding: 36px 0 20px; }
+      html[data-theme="editorial"] header h1 { font-size: 32px; }
+      html[data-theme="editorial"] section { display: block; }
+      html[data-theme="editorial"] h2 { margin-bottom: 10px; }
+    }
+
+    /* ===== Theme: terminal (developer, always dark, monospace accents) ===== */
+    @media screen {
+      html[data-theme="terminal"] {
+        --accent: #7ee787; --text: #c9d1d9; --muted: #8b949e; --rule: #30363d;
+        --bg: #010409; --paper: #0d1117; --chip: #161b22; --line: #30363d; --hover: #161b22;
+        --mono: ui-monospace, "SF Mono", "JetBrains Mono", "Cascadia Code", Menlo, Consolas, monospace;
+        color-scheme: dark;
+      }
+      html[data-theme="terminal"] .page { border: 1px solid #30363d; box-shadow: 0 0 0 1px rgba(126,231,135,.04), 0 16px 40px rgba(0,0,0,.5); }
+      html[data-theme="terminal"] header { background: #0d1117; border-bottom: 1px solid #30363d; }
+      html[data-theme="terminal"] header h1 { font-family: var(--mono); color: #7ee787; text-transform: none; letter-spacing: 0; }
+      html[data-theme="terminal"] header h1::before { content: "> "; color: #8b949e; }
+      html[data-theme="terminal"] header h1::after { content: "_"; color: #7ee787; animation: blink 1.1s steps(1) infinite; }
+      html[data-theme="terminal"] header .role { color: #79c0ff; font-family: var(--mono); font-weight: 500; font-size: 15px; }
+      html[data-theme="terminal"] .contact { color: #8b949e; font-family: var(--mono); font-size: 13px; }
+      html[data-theme="terminal"] .contact svg { fill: #7ee787; }
+      html[data-theme="terminal"] .contact a:hover { color: #7ee787; }
+      html[data-theme="terminal"] h2 { font-family: var(--mono); text-transform: none; letter-spacing: 0; font-size: 15px; color: #7ee787; }
+      html[data-theme="terminal"] h2::before { content: "## "; color: #8b949e; }
+      html[data-theme="terminal"] .skills dt { font-family: var(--mono); font-weight: 500; font-size: 13.5px; color: #d2a8ff; }
+      html[data-theme="terminal"] .chip { font-family: var(--mono); font-size: 12.5px; color: #79c0ff; border: 1px solid #30363d; border-radius: 4px; }
+      html[data-theme="terminal"] .job-head h3 { color: #e6edf3; }
+      html[data-theme="terminal"] .job-head time { font-family: var(--mono); font-size: 13px; font-weight: 400; color: #ffa657; }
+      html[data-theme="terminal"] .job::before { border-color: #7ee787; }
+      html[data-theme="terminal"] .job:first-child::before, html[data-theme="terminal"] .job:hover::before { background: #7ee787; }
+      html[data-theme="terminal"] .project { color: #8b949e; }
+      html[data-theme="terminal"] li::marker { color: #7ee787; content: "- "; font-family: var(--mono); }
+      html[data-theme="terminal"] .edu li span:last-child { font-family: var(--mono); font-size: 13px; color: #ffa657; }
+      html[data-theme="terminal"] a:hover { color: #7ee787; }
+      html[data-theme="terminal"] .actions button { font-family: var(--mono); border-color: #7ee787; color: #7ee787; }
+      html[data-theme="terminal"] .actions button:hover { background: #7ee787; color: #0d1117; }
+    }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { header h1::after { animation: none !important; } }
+
+    @media (max-width: 720px) {
+      .page { margin: 0; padding: 32px 22px; border-radius: 0; box-shadow: none; }
+      header h1 { font-size: 26px; }
+      .skills { grid-template-columns: 1fr; gap: 0; }
+      .skills dd { margin-bottom: 8px; }
+      .job-head { flex-direction: column; gap: 0; }
+      .edu li { flex-direction: column; gap: 0; margin-bottom: 6px; }
+      .actions { margin: 16px auto 32px; justify-content: center; }
+      header { margin: 0 -22px 4px; padding: 32px 22px 24px; }
+      .page { padding-top: 0; }
+      .skills dd { margin-bottom: 10px; }
+      .timeline { margin-left: 4px; padding-left: 18px; }
+      .job::before { left: -14px; }
+    }
+
+    @page { size: A4; margin: 14mm 15mm; }
+    @media print {
+      :root {
+        --accent: #1F3A5F; --text: #1f2328; --muted: #57606a;
+        --rule: #1F3A5F; --bg: #fff; --paper: #fff;
+      }
+      body { font-size: 10pt; line-height: 1.4; background: #fff; }
+      .page { margin: 0; padding: 0; max-width: none; box-shadow: none; border-radius: 0; }
+      header h1 { font-size: 22pt; }
+      header .role { font-size: 12pt; }
+      .contact { font-size: 9.5pt; }
+      section { margin-top: 14pt; }
+      h2 { font-size: 10.5pt; margin-bottom: 7pt; }
+      .job + .job { margin-top: 10pt; }
+      .job { break-inside: avoid; }
+      .job-head h3, .job-head time { font-size: 10pt; }
+      .project { font-size: 9.5pt; }
+      .actions { display: none; }
+      a { text-decoration: none; }
+      .chip + .chip::before { content: ", "; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <h1>Nguyen Thanh Cuong</h1>
+      <p class="role">Senior Software Engineer | <span class="nowrap">.NET / Full-stack</span></p>
+      <ul class="contact">
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+          Ho Chi Minh City, Vietnam
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+          <a href="tel:+84357674849">+84 357 674 849</a>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5z"/></svg>
+          <a href="mailto:mr.cnguyen94@gmail.com">mr.cnguyen94@gmail.com</a>
+        </li>
+      </ul>
+    </header>
+
+    <section aria-labelledby="profile">
+      <h2 id="profile">Profile</h2>
+      <p>Senior Software Engineer with 10 years building enterprise web and mobile apps for clients in Norway, Hong Kong, the UK and Southeast Asia. Strong in C#/.NET, Angular, SQL Server and Azure, plus 4+ years with Flutter. Known for modernizing legacy systems and setting up CI/CD. Builds AI skills and workflows with GitHub Copilot and Claude to speed up code review, deployment and ticket delivery.</p>
+    </section>
+
+    <section aria-labelledby="skills">
+      <h2 id="skills">Skills</h2>
+      <dl class="skills">
+        <dt>Backend</dt><dd><span class="chip">C#</span><span class="chip">.NET (latest)</span><span class="chip">ASP.NET Core Web API</span><span class="chip">EF Core</span><span class="chip">REST APIs</span></dd>
+        <dt>Architecture</dt><dd><span class="chip">Clean Architecture</span><span class="chip">SOLID</span><span class="chip">DDD</span><span class="chip">Monolith</span><span class="chip">RabbitMQ</span><span class="chip">Wolverine</span></dd>
+        <dt>Frontend &amp; Mobile</dt><dd><span class="chip">Angular</span><span class="chip">JavaScript</span><span class="chip">Flutter</span></dd>
+        <dt>Cloud, Data &amp; Ops</dt><dd><span class="chip">Azure</span><span class="chip">Azure DevOps CI/CD</span><span class="chip">SQL Server</span><span class="chip">Redis</span><span class="chip">Grafana</span></dd>
+        <dt>Testing</dt><dd><span class="chip">Playwright</span><span class="chip">unit &amp; integration testing</span><span class="chip">code review</span></dd>
+        <dt>AI</dt><dd><span class="chip">GitHub Copilot (GH-300)</span><span class="chip">Claude Code</span><span class="chip">AI skills &amp; agent workflows</span></dd>
+      </dl>
+    </section>
+
+    <section aria-labelledby="experience">
+      <h2 id="experience">Work Experience</h2>
+      <div class="timeline">
+
+      <article class="job">
+        <div class="job-head">
+          <h3>Senior Software Engineer — <span class="company">Restaff (House of Norway)</span></h3>
+          <time>Jan 2021 – Present</time>
+        </div>
+        <p class="project">Upheads (Norway) · Supply chain software: CRM, logistics and Microsoft subscription services</p>
+        <ul>
+          <li>Led a team of 5 members to build and release the HR module</li>
+          <li>Upgraded the Uptime project from .NET Framework to the latest .NET</li>
+          <li>Built new applications with the latest .NET, Angular, REST APIs and Azure, following Clean Architecture and SOLID</li>
+          <li>Implemented messaging and caching with RabbitMQ, Wolverine and Redis; monitored services with Grafana</li>
+          <li>Integrated and migrated data with Dynamics 365 Business Central, Uni and Finago via REST APIs</li>
+          <li>Analyzed the legacy core module and introduced a simpler approach that improved team productivity</li>
+          <li>Wrote unit, integration and Playwright tests; reviewed code and built CI/CD pipelines with Azure DevOps</li>
+          <li>Designed architecture and CI/CD for Flutter mobile apps; shipped to App Store and Google Play</li>
+          <li>Built AI skills for GitHub Copilot &amp; Claude to automate code review and deployment</li>
+          <li>Helped build Bravo (internal AI platform): shared knowledge base and AI workflow for the PBI/ticket lifecycle</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <div class="job-head">
+          <h3>Software Engineer — <span class="company">Home Credit Vietnam</span></h3>
+          <time>Feb 2019 – Dec 2020</time>
+        </div>
+        <p class="project">Home Credit Customer App · Consumer finance &amp; e-wallet (loans, cash loan, credit card, payments, shopping)</p>
+        <ul>
+          <li>Developed and maintained loan, cash loan and credit card management, payment and shopping features</li>
+          <li>Worked across iOS (Swift), Android (Kotlin) and Xamarin using MVVM; reviewed code for the team</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <div class="job-head">
+          <h3>Software Engineer — <span class="company">Groove Technology</span></h3>
+          <time>Jul 2018 – Jan 2019</time>
+        </div>
+        <p class="project">Adjuno · Logistics platform for Hong Kong and the UK</p>
+        <ul>
+          <li>Built resource, booking, services, warehouse and reporting features with .NET Core, Angular and SQL Server</li>
+          <li>Designed UI/UX for new applications on Azure and improved legacy core modules</li>
+          <li>Reviewed code and developed new features on the existing framework</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <div class="job-head">
+          <h3>Junior Software Engineer — <span class="company">Futurify</span></h3>
+          <time>Jun 2017 – Jun 2018</time>
+        </div>
+        <p class="project">Outsourced web and mobile projects for clients in Canada, India and Vietnam</p>
+        <ul>
+          <li>Hoozing: smart real estate startup platform</li>
+          <li>Jobhop: recruitment startup platform</li>
+          <li>Kipple: mobile wallet app for Malaysia</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <div class="job-head">
+          <h3>Junior Software Engineer — <span class="company">FPT Information System</span></h3>
+          <time>Mar 2016 – May 2017</time>
+        </div>
+        <p class="project">FPT iHotel · Hotel ERP for Saigon Tourist and Rex Hotel</p>
+        <ul>
+          <li>Built web and mobile modules for HR, room and tour booking, services, stock and reporting</li>
+        </ul>
+      </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="education">
+      <h2 id="education">Education &amp; Certifications</h2>
+      <ul class="edu">
+        <li><span>Bachelor's degree, Computer Software Engineering — VNU-HCM University of Science</span><span>2012 – 2016</span></li>
+        <li><span>GitHub Copilot (GH-300) — Microsoft</span><span>2026</span></li>
+        <li><span>Microsoft Certified: Azure Developer Associate — Microsoft</span><span>2023</span></li>
+        <li><span>Professional Scrum Master I (PSM I) — Scrum.org</span><span>2022</span></li>
+      </ul>
+    </section>
+  </main>
+
+  <div class="actions">
+    <button type="button" onclick="window.print()">Download PDF</button>
+  </div>
+</body>
+</html>
